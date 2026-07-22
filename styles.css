@@ -1,0 +1,420 @@
+/* Стилі для кабінету логопеда */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 0;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  list-style-type: none;
+  padding: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+}
+
+main {
+  min-height: calc(100vh - 200px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}
+/* Пастельна палітра: світло-блакитний, турquoise, теплий жовтий, блакитно-фіолетовий, персиковий, м'яка кремова */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #fff;
+  overflow-x: hidden;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Header та Hero секція */
+.header-section {
+  background-color: #e6f7ff; /* Світло-блакитний фон */
+  padding: 2rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-content {
+  text-align: center;
+  padding: 1rem;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #1a3c6e; /* Темно-синій для заголовків */
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #4682b4; /* Турquoise */
+  margin-bottom: 2rem;
+}
+
+.decorative-illustration {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  margin: 1rem auto;
+}
+
+/* Конференція */
+.conference-section {
+  background-color: #fff;
+  padding: 3rem 0;
+  text-align: center;
+}
+
+.conference-section h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #1a3c6e;
+}
+
+.conference-intro {
+  font-size: 1.1rem;
+  color: #5D8AA8;
+  margin-bottom: 2rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.join-button {
+  display: inline-block;
+  background-color: #ffdab9; /* Персиковий */
+  color: #1a3c6e;
+  font-size: 1.3rem;
+  font-weight: bold;
+  padding: 1.2rem 2rem;
+  border-radius: 50px;
+  text-decoration: none;
+  margin: 1rem 0;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border: none;
+  cursor: pointer;
+  min-width: 250px;
+  max-width: 300px;
+}
+
+.join-button:hover,
+.join-button:focus-visible {
+  background-color: #ffbb7d; /* Більш темний персиковий */
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.join-button:active {
+  transform: translateY(0);
+}
+
+.note {
+  color: #87CEEB; /* Світло-блакитний */
+  font-size: 0.9rem;
+  margin-top: 1rem;
+}
+
+/* Підготовка */
+.preparation-section {
+  background-color: #fff;
+  padding: 3rem 0;
+}
+
+.preparation-section h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #1a3c6e;
+}
+
+.preparation-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.preparation-card {
+  background-color: #f8f9fa;
+  border-radius: 15px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.preparation-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card-icon {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 1rem;
+}
+
+.preparation-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #1a3c6e;
+}
+
+/* Активності */
+.activities-section {
+  background-color: #f0f8ff; /* Світло-блакитний фон */
+  padding: 3rem 0;
+}
+
+.activities-section h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #1a3c6e;
+}
+
+.activities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.activity-card {
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.activity-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.activity-icon {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 1rem;
+}
+
+.activity-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #1a3c6e;
+}
+
+/* Спеціаліст */
+.specialist-section {
+  background-color: #fff;
+  padding: 3rem 0;
+  text-align: center;
+}
+
+.specialist-section h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #1a3c6e;
+}
+
+.specialist-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.avatar-placeholder {
+  width: 150px;
+  height: 150px;
+  margin: 0 auto;
+}
+
+.specialist-info h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #1a3c6e;
+}
+
+.specialist-info p {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Контакти */
+.contact-section {
+  background-color: #f0f8ff; /* Світло-блакитний фон */
+  padding: 3rem 0;
+}
+
+.contact-section h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #1a3c6e;
+}
+
+.contacts-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.contact-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 1.5rem;
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.contact-icon {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 1rem;
+}
+
+.contact-label {
+  font-weight: bold;
+  color: #1a3c6e;
+  margin-bottom: 0.5rem;
+}
+
+.contact-value {
+  text-decoration: none;
+  color: #4682b4; /* Турquoise */
+  transition: color 0.3s ease;
+}
+
+.contact-value:hover,
+.contact-value:focus-visible {
+  color: #1a3c6e;
+}
+
+/* Footer */
+.footer {
+  background-color: #1a3c6e; /* Темно-синій фон */
+  color: #fff;
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.footer p {
+  margin-bottom: 0.5rem;
+}
+
+/* Адаптивність */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+  
+  .subtitle {
+    font-size: 1rem;
+  }
+  
+  .conference-section h2 {
+    font-size: 1.5rem;
+  }
+  
+  .join-button {
+    font-size: 1.1rem;
+    padding: 1rem 1.5rem;
+    min-width: 200px;
+  }
+  
+  .preparation-grid,
+  .activities-grid,
+  .contacts-list {
+    grid-template-columns: 1fr;
+  }
+  
+  .specialist-content {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 0.5rem;
+  }
+  
+  .hero-content h1 {
+    font-size: 1.7rem;
+  }
+  
+  .join-button {
+    font-size: 1rem;
+    padding: 0.8rem 1rem;
+    min-width: 180px;
+  }
+  
+  .preparation-card,
+  .activity-card,
+  .contact-item {
+    padding: 1.5rem;
+  }
+}
+
+/* Зменшення руху для користувачів, які вимкнули анимації */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  .preparation-card:hover,
+  .activity-card:hover,
+  .join-button:hover {
+    transform: none;
+  }
+}
