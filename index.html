@@ -1,1 +1,227 @@
-<html><body>Hello World!</body></html>
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кабінет логопеда — онлайн-заняття</title>
+  <meta name="description" content="Онлайн-кабінет логопеда: підготовка до заняття, корисна інформація та швидкий перехід до відеоконференції.">
+  <meta name="og:title" content="Кабінет логопеда — онлайн-заняття">
+  <meta name="og:description" content="Онлайн-кабінет логопеда: підготовка до заняття, корисна інформація та швидкий перехід до відеоконференції.">
+  <meta name="og:type" content="website">
+  <meta name="theme-color" content="#87CEEB">
+  <style>
+    /* Стилі завантажуються зовнішнім файлом styles.css */
+  </style>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header та Hero секція -->
+  <header class="header-section">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Кабінет логопеда</h1>
+        <p class="subtitle">Заняття для красивого та впевненого мовлення</p>
+        <svg class="decorative-illustration" viewBox="0 0 300 150" aria-hidden="true">
+          <!-- Speech bubble -->
+          <path d="M40,80 Q20,60 20,40 T40,20 H120 Q140,20 140,40 V70 L130,90 H40 Q20,90 20,70 Z" fill="#87CEEB" opacity="0.6"/>
+          <text x="50" y="55" font-family="Arial, sans-serif" font-size="20" fill="#1a3c6e">А</text>
+          
+          <!-- Microphone -->
+          <path d="M180,40 L180,20 M160,60 L200,60 M170,50 Q170,30 190,30 Q210,30 210,50" stroke="#5D8AA8" stroke-width="4" fill="none"/>
+          <circle cx="190" cy="70" r="15" stroke="#5D8AA8" stroke-width="3" fill="#E6E6FA"/>
+          <path d="M190,85 L190,110 M180,110 L200,110" stroke="#5D8AA8" stroke-width="3"/>
+          
+          <!-- Sound waves -->
+          <line x1="240" y1="50" x2="260" y2="50" stroke="#4682B4" stroke-width="2"/>
+          <line x1="235" y1="55" x2="265" y2="55" stroke="#4682B4" stroke-width="2"/>
+          <line x1="230" y1="60" x2="270" y2="60" stroke="#4682B4" stroke-width="2"/>
+          
+          <!-- Smile face -->
+          <circle cx="250" cy="90" r="20" fill="#FFDAB9"/>
+          <circle cx="243" cy="85" r="2" fill="#333"/>
+          <circle cx="257" cy="85" r="2" fill="#333"/>
+          <path d="M240,95 Q250,105 260,95" stroke="#333" stroke-width="2" fill="none"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <!-- Конференція -->
+  <main class="conference-section">
+    <div class="container">
+      <h2>Приєднатися до заняття</h2>
+      <p class="conference-intro">Натисніть кнопку нижче, щоб увійти в онлайн-кабінет для заняття.</p>
+      
+      <a id="join-conference-btn" href="#" target="_blank" rel="noopener noreferrer" class="join-button">
+        Увійти до конференції
+      </a>
+      
+      <p class="note">Перевірте камеру, мікрофон і звук перед заняттям</p>
+    </div>
+  </main>
+
+  <!-- Підготовка -->
+  <section class="preparation-section">
+    <div class="container">
+      <h2>Як підготуватися до заняття</h2>
+      <div class="preparation-grid">
+        <article class="preparation-card">
+          <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15h-2v-2h2v2zm0-4h-2V9h2v4z" fill="#4682B4"/>
+            <path d="M13 7h-2v2h2V7zm0 4h-2v2h2v-2zm0 4h-2v2h2v-2z" fill="#5D8AA8"/>
+          </svg>
+          <h3>Оберіть тихе місце</h3>
+          <p>Виберіть тихе та добре освітлене місце, де вас ніхто не буде перешкоджати.</p>
+        </article>
+
+        <article class="preparation-card">
+          <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z" fill="#87CEEB"/>
+            <path d="M6 12h2v2H6zm0-3h2v2H6zm0 6h2v2H6z" fill="#E6E6FA"/>
+          </svg>
+          <h3>Перевірте техніку</h3>
+          <p>Перевірте камеру, мікрофон і звук на своєму пристрої.</p>
+        </article>
+
+        <article class="preparation-card">
+          <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4c0-1.1.9-2 2-2zm0 2v16h12V4H6z" fill="#FFDAB9"/>
+            <path d="M8 7h8v2H8V7zm0 4h8v2H8v-2zm0 4h8v2H8v-2z" fill="#87CEEB"/>
+          </svg>
+          <h3>Підготуйте речі</h3>
+          <p>Підготуйте дзеркало, зошит і олівець для вправ.</p>
+        </article>
+
+        <article class="preparation-card">
+          <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" fill="#E6E6FA"/>
+            <path d="M12 6v6l4 2" stroke="#4682B4" stroke-width="2" fill="none"/>
+          </svg>
+          <h3>Приєднайтеся вчасно</h3>
+          <p>Приєднайтеся за кілька хвилин до початку заняття.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Активності -->
+  <section class="activities-section">
+    <div class="container">
+      <h2>Чим ми займаємося</h2>
+      <div class="activities-grid">
+        <article class="activity-card">
+          <svg class="activity-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2a5 5 0 0 1 5 5v3h-2V7a3 3 0 0 0-6 0v3H8V7a5 5 0 0 1 4-5zM6 14c0 2.21 1.79 4 4 4h4c2.21 0 4-1.79 4-4v-4H6v4z" fill="#87CEEB"/>
+            <path d="M8 18h8v2H8v-2z" fill="#E6E6FA"/>
+          </svg>
+          <h3>Артикуляційна гімнастика</h3>
+          <p>Вправи для розвитку мовленнєвого апарату та чіткості мовлення.</p>
+        </article>
+
+        <article class="activity-card">
+          <svg class="activity-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18zm0 16a7 7 0 1 0 0-14 7 7 0 0 0 0 14z" fill="#FFDAB9"/>
+            <path d="M12 5v14 M5 12h14" stroke="#87CEEB" stroke-width="2"/>
+          </svg>
+          <h3>Постановка звуків</h3>
+          <p>Навчання правильному вимовленню звуків та їх закріпленні.</p>
+        </article>
+
+        <article class="activity-card">
+          <svg class="activity-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9c.83 0 1.5-.67 1.5-1.5 0-.39-.15-.74-.39-1.01-.23-.26-.38-.61-.38-.99 0-.83.67-1.5 1.5-1.5H16c2.76 0 5-2.24 5-5 0-4.42-4.03-8-9-8zm-5.5 9c-.83 0-1.5.67-1.5 1.5S5.67 15 6.5 15H8v1.5H6.5c-1.93 0-3.5 1.57-3.5 3.5h15c0-2.48-2.02-4.5-4.5-4.5h-1.5V15h1.5c.83 0 1.5-.67 1.5-1.5S15.33 12 14.5 12H12v-1.5h2.5c2.48 0 4.5 2.02 4.5 4.5H7v-1.5h1.5V12H6.5z" fill="#E6E6FA"/>
+            <path d="M10 15h4v2h-4v-2zm0-3h4v2h-4v-2z" fill="#87CEEB"/>
+          </svg>
+          <h3>Розвиток мовлення</h3>
+          <p>Розвиток зв'язного мовлення та багатого словникового запасу.</p>
+        </article>
+
+        <article class="activity-card">
+          <svg class="activity-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H8v-3H6v3H4V7h2v3h2V7h2v10zm5 0h-3V7h3v10z" fill="#87CEEB"/>
+            <circle cx="9" cy="10" r="1.5" fill="#E6E6FA"/>
+          </svg>
+          <h3>Увага та дихання</h3>
+          <p>Вправи на розвиток уваги, пам'яті те дихання.</p>
+        </article>
+
+        <article class="activity-card">
+          <svg class="activity-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="#FFDAB9"/>
+            <path d="M12 17a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" fill="#E6E6FA"/>
+          </svg>
+          <h3>Ігрові завдання</h3>
+          <p>Цікаві мовленнєві ігри та завдання для навчання в играх.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Спеціаліст -->
+  <section class="specialist-section">
+    <div class="container">
+      <h2>Ваш логопед</h2>
+      <div class="specialist-content">
+        <div class="avatar-placeholder" aria-hidden="true">
+          <svg viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="40" fill="#E6E6FA"/>
+            <circle cx="38" cy="42" r="4" fill="#333"/>
+            <circle cx="62" cy="42" r="4" fill="#333"/>
+            <path d="M35 60 Q50 70 65 60" stroke="#4682B4" stroke-width="3" fill="none"/>
+          </svg>
+        </div>
+        <div class="specialist-info">
+          <!-- Замініть ім'я та опис логопеда на справжню інформацію. -->
+          <h3>Ім'я фахівця</h3>
+          <p>Фахівець з логопедії з досвідтом роботи з дітьми та дорослими. Надає допомогу у виявленні та корекції розладів мовлення, проводить заняття в інтерактивній та приємній формі.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакти -->
+  <section class="contact-section">
+    <div class="container">
+      <h2>Контакти</h2>
+      <div class="contacts-list">
+        <!-- Замініть контактні дані на справжні. -->
+        <article class="contact-item">
+          <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-7.95 0-14-6.05-14-14 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="#87CEEB"/>
+          </svg>
+          <div class="contact-label">Телефон</div>
+          <a href="tel:+380999999999" class="contact-value">+380 (99) 999-99-99</a>
+        </article>
+
+        <article class="contact-item">
+          <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="#E6E6FA"/>
+            <path d="M4 6h16v2l-8 5-8-5V6z" fill="#87CEEB"/>
+          </svg>
+          <div class="contact-label">Електронна пошта</div>
+          <a href="mailto:example@example.com" class="contact-value">logoped@example.com</a>
+        </article>
+
+        <article class="contact-item">
+          <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.9h-2v-3.6h-2v-2.4h2v-1.2c0-1.66 1-2.85 2.5-2.85 1.14 0 1.77.08 2.04.11v2.32h-1.36c-.92 0-1.1.44-1.1.87v1.8h2.5l-.37 2.4h-2.13v3.6z" fill="#FFDAB9"/>
+          </svg>
+          <div class="contact-label">Месенджер</div>
+          <a href="#" class="contact-value">@messanger_user</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>Кабінет логопеда &copy; <span id="current-year"></span></p>
+      <p>Турботливий підхід та дружня атмосфера на кожному занятті</p>
+    </div>
+  </footer>
+
+  <!-- Зовнішні стилі -->
+  <script src="script.js"></script>
+</body>
+</html>
