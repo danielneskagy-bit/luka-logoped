@@ -52,11 +52,32 @@
       <h2>Приєднатися до заняття</h2>
       <p class="conference-intro">Натисніть кнопку нижче, щоб увійти в онлайн-кабінет для заняття.</p>
       
-      <a id="join-conference-btn" href="#" target="_blank" rel="noopener noreferrer" class="join-button">
-        Увійти до конференції
-      </a>
-      
-      <p class="note">Перевірте камеру, мікрофон і звук перед заняттям</p>
+       <a id="join-conference-btn" href="#" target="_blank" rel="noopener noreferrer" class="join-button">
+         Увійти до конференції
+       </a>
+       
+       <button id="like-button" class="like-button">
+         Поставити вподобайку
+       </button>
+       
+       <button id="reschedule-button" class="reschedule-button">
+         Перенести заняття
+       </button>
+       
+       <div id="reschedule-modal" class="reschedule-overlay" role="dialog" aria-modal="true" aria-label="Перенести заняття" hidden>
+         <div class="reschedule-modal">
+           <label for="reschedule-date">Дата</label>
+           <input type="date" id="reschedule-date">
+           <label for="reschedule-time">Час</label>
+           <input type="time" id="reschedule-time">
+           <div class="reschedule-actions">
+             <button id="reschedule-confirm" class="reschedule-confirm">Підтвердити</button>
+             <button id="reschedule-cancel" class="reschedule-cancel">Скасувати</button>
+           </div>
+         </div>
+       </div>
+       
+       <p class="note">Перевірте камеру, мікрофон і звук перед заняттям</p>
     </div>
   </main>
 
