@@ -422,7 +422,7 @@ body {
 
 /* Контакти */
 .contact-section {
-  background-color: #f0f8ff; /* Світло-блакитний фон */
+  background-color: #f0f8ff;
   padding: 3rem 0;
 }
 
@@ -433,46 +433,35 @@ body {
   color: #1a3c6e;
 }
 
-.contacts-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 2rem;
-  max-width: 800px;
-  margin: 0 auto;
-}
-
-.contact-item {
+.social-links {
   display: flex;
-  flex-direction: column;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.social-link {
+  display: flex;
   align-items: center;
-  text-align: center;
-  padding: 1.5rem;
-  background-color: #fff;
-  border-radius: 15px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #e6f7ff;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
-.contact-icon {
-  width: 50px;
-  height: 50px;
-  margin-bottom: 1rem;
+.social-link:hover,
+.social-link:focus-visible {
+  background-color: #87CEEB;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
 }
 
-.contact-label {
-  font-weight: bold;
-  color: #1a3c6e;
-  margin-bottom: 0.5rem;
-}
-
-.contact-value {
-  text-decoration: none;
-  color: #4682b4; /* Турquoise */
-  transition: color 0.3s ease;
-}
-
-.contact-value:hover,
-.contact-value:focus-visible {
-  color: #1a3c6e;
+.social-link:hover svg,
+.social-link:focus-visible svg {
+  fill: #1a3c6e;
 }
 
 /* Footer */
@@ -508,8 +497,7 @@ body {
   }
   
   .preparation-grid,
-  .activities-grid,
-  .contacts-list {
+  .activities-grid {
     grid-template-columns: 1fr;
   }
   
@@ -534,8 +522,7 @@ body {
   }
   
   .preparation-card,
-  .activity-card,
-  .contact-item {
+  .activity-card {
     padding: 1.5rem;
   }
 }
@@ -550,7 +537,8 @@ body {
   
   .preparation-card:hover,
   .activity-card:hover,
-  .join-button:hover {
+  .join-button:hover,
+  .social-link:hover {
     transform: none;
   }
 }
