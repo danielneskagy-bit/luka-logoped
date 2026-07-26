@@ -89,15 +89,16 @@ body {
 
 .subtitle {
   font-size: 1.2rem;
-  color: #4682b4; /* Турquoise */
+  color: #4682b4;
   margin-bottom: 2rem;
 }
 
-.decorative-illustration {
-  width: 100%;
-  max-width: 300px;
-  height: auto;
-  margin: 1rem auto;
+.hero-description {
+  font-size: 1rem;
+  color: #1a3c6e;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.7;
 }
 
 /* Конференція */
@@ -124,49 +125,46 @@ body {
 
 .join-button {
   display: inline-block;
-  background-color: #ffdab9; /* Персиковий */
+  background-color: #87CEEB;
   color: #1a3c6e;
-  font-size: 1.3rem;
+  font-size: 1rem;
   font-weight: bold;
-  padding: 1.2rem 2rem;
-  border-radius: 50px;
+  padding: 0.6rem 1.4rem;
+  border-radius: 6px;
   text-decoration: none;
-  margin: 1rem 0;
+  margin: 0.5rem 0;
   transition: all 0.3s ease;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   border: none;
   cursor: pointer;
-  min-width: 250px;
-  max-width: 300px;
 }
 
 .join-button:hover,
 .join-button:focus-visible {
-  background-color: #ffbb7d; /* Більш темний персиковий */
+  background-color: #5D8AA8; /* Темніший блакитний */
   transform: translateY(-3px);
   box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
 }
 
 .like-button {
   display: inline-block;
-  background-color: #ffdab9; /* Персиковий */
+  background-color: #ffe066;
   color: #1a3c6e;
-  font-size: 1.1rem;
+  font-size: 1rem;
   font-weight: bold;
-  padding: 0.8rem 1.5rem;
-  border-radius: 50px;
+  padding: 0.5rem 1.2rem;
+  border-radius: 6px;
   text-decoration: none;
-  margin: 1rem 0.5rem;
+  margin: 1rem auto 0;
   transition: all 0.3s ease;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   border: none;
   cursor: pointer;
-  min-width: 200px;
 }
 
 .like-button:hover,
 .like-button:focus-visible {
-  background-color: #ffbb7d; /* Більш темний персиковий */
+  background-color: #f5c542;
   transform: translateY(-3px);
   box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
 }
@@ -177,30 +175,70 @@ body {
 
 .reschedule-button {
   display: inline-block;
-  background-color: #87CEEB; /* Світло-блакитний */
+  background-color: #ffe066;
   color: #1a3c6e;
-  font-size: 1.1rem;
+  font-size: 1rem;
   font-weight: bold;
-  padding: 0.8rem 1.5rem;
-  border-radius: 50px;
+  padding: 0.5rem 1.2rem;
+  border-radius: 6px;
   text-decoration: none;
-  margin: 1rem 0.5rem;
+  margin: 0.5rem 0;
   transition: all 0.3s ease;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   border: none;
   cursor: pointer;
-  min-width: 200px;
 }
 
 .reschedule-button:hover,
 .reschedule-button:focus-visible {
-  background-color: #5D8AA8; /* Темніший блакитний */
+  background-color: #f5c542;
   transform: translateY(-3px);
   box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
 }
 
 .reschedule-button:active {
   transform: translateY(0);
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.5rem;
+}
+
+.game-button {
+  display: inline-block;
+  background-color: #87CEEB;
+  color: #1a3c6e;
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  text-decoration: none;
+  margin: 0.5rem 0;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border: none;
+  cursor: pointer;
+}
+
+.game-button:hover,
+.game-button:focus-visible {
+  background-color: #5D8AA8;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.game-button:active {
+  transform: translateY(0);
+}
+
+.countdown-text {
+  font-size: 1rem;
+  color: #5D8AA8;
+  margin-bottom: 1rem;
 }
 
 .reschedule-overlay {
@@ -440,6 +478,11 @@ body {
   flex-wrap: wrap;
 }
 
+.contact-section .like-button {
+  display: block;
+  margin: 1.5rem auto 0;
+}
+
 .social-link {
   display: flex;
   align-items: center;
@@ -490,10 +533,10 @@ body {
     font-size: 1.5rem;
   }
   
-  .join-button {
-    font-size: 1.1rem;
-    padding: 1rem 1.5rem;
-    min-width: 200px;
+  .join-button,
+  .game-button {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
   }
   
   .preparation-grid,
@@ -515,10 +558,10 @@ body {
     font-size: 1.7rem;
   }
   
-  .join-button {
-    font-size: 1rem;
-    padding: 0.8rem 1rem;
-    min-width: 180px;
+  .join-button,
+  .game-button {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.8rem;
   }
   
   .preparation-card,
@@ -538,6 +581,7 @@ body {
   .preparation-card:hover,
   .activity-card:hover,
   .join-button:hover,
+  .game-button:hover,
   .social-link:hover {
     transform: none;
   }

@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', function() {
       // Повернути звичайний вигляд через 1 секунду
       setTimeout(() => {
         this.innerHTML = 'Поставити вподобайку';
-        this.style.backgroundColor = '#ffdab9';
+        this.style.backgroundColor = '#ffe066';
         this.style.transform = 'scale(1)';
       }, 1000);
     });
